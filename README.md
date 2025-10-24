@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # fcc_the_gurukul
 
 A new Flutter project.
@@ -16,3 +17,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# fcc-the-gurukul-app
+>>>>>>> a4e6a3b9f52e4ac1c51ae25628622a0572cd50ec
